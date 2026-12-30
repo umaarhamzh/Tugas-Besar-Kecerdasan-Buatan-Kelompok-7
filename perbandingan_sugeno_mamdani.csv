@@ -1,0 +1,1323 @@
+Index,Hours_Studied,Attendance,Previous_Scores,Exam_Score,Acuan,Prediksi_Sugeno,Skor_Sugeno,Prediksi_Mamdani,Skor_Mamdani
+743,20,71,87,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5551,22,71,98,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3442,21,91,53,71,Siap,Cukup Siap,67,Cukup Siap,67
+6571,12,91,81,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+4204,21,63,95,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2516,21,79,84,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4047,37,73,71,72,Siap,Cukup Siap,67,Cukup Siap,67
+1706,24,84,52,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1075,17,98,71,70,Siap,Cukup Siap,67,Cukup Siap,67
+233,16,94,76,70,Siap,Cukup Siap,67,Cukup Siap,67
+2802,22,68,87,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3264,24,96,69,72,Siap,Cukup Siap,67,Cukup Siap,67
+4712,22,68,76,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5849,17,67,97,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+1919,17,72,66,65,Cukup Siap,Tidak Siap,63.2849162,Tidak Siap,59.51875601
+1543,17,60,86,63,Tidak Siap,Cukup Siap,65.51923077,Tidak Siap,60.81907494
+1005,22,60,92,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+3187,25,97,85,74,Siap,Siap,70.6,Siap,81.39487573
+2987,21,79,86,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6357,11,82,97,69,Siap,Cukup Siap,67,Cukup Siap,67
+5359,18,69,100,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5385,20,98,80,70,Siap,Cukup Siap,67,Cukup Siap,67
+61,19,65,66,62,Tidak Siap,Tidak Siap,62.43478261,Tidak Siap,59.51875601
+4560,14,78,62,63,Tidak Siap,Tidak Siap,62.68493151,Tidak Siap,57.80029326
+4730,13,86,54,66,Cukup Siap,Tidak Siap,62.75757576,Tidak Siap,57.95556546
+6389,25,94,85,74,Siap,Siap,70.6,Siap,81.39487573
+3414,17,100,76,70,Siap,Cukup Siap,67,Cukup Siap,67
+5072,24,74,95,71,Siap,Cukup Siap,67,Cukup Siap,67
+217,19,70,54,89,Siap,Tidak Siap,61.04477612,Tidak Siap,57.73029375
+2955,30,98,51,71,Siap,Cukup Siap,67,Cukup Siap,67
+2357,21,95,63,70,Siap,Cukup Siap,67,Cukup Siap,67
+3718,19,77,90,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+476,23,77,51,67,Cukup Siap,Cukup Siap,66.17647059,Tidak Siap,64.28538689
+1101,3,62,67,55,Tidak Siap,Tidak Siap,60,Tidak Siap,56.92047909
+6192,16,79,82,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+3181,23,78,54,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6498,20,98,67,71,Siap,Cukup Siap,67,Cukup Siap,67
+5818,13,97,87,71,Siap,Cukup Siap,67.93617021,Siap,76.38717984
+4500,14,86,78,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+511,20,97,62,69,Siap,Cukup Siap,67,Cukup Siap,67
+6345,20,61,81,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+4775,25,62,95,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3458,20,73,70,66,Cukup Siap,Cukup Siap,66.06666667,Tidak Siap,62.59338103
+247,16,78,83,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+3065,22,64,62,65,Cukup Siap,Tidak Siap,60.96551724,Tidak Siap,57.28288828
+3405,5,95,92,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5272,13,84,71,64,Tidak Siap,Cukup Siap,66.375,Tidak Siap,64.53700712
+5540,30,74,94,70,Siap,Siap,69.66666667,Siap,82.22002158
+4602,30,63,97,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3982,39,75,82,73,Siap,Cukup Siap,67,Cukup Siap,67
+4267,8,60,93,62,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+3483,20,85,75,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5650,19,61,66,61,Tidak Siap,Tidak Siap,62.43478261,Tidak Siap,59.51875601
+230,16,100,63,69,Siap,Cukup Siap,67,Cukup Siap,67
+31,31,70,66,69,Siap,Cukup Siap,66.57142857,Tidak Siap,63.81437247
+5901,5,61,84,60,Tidak Siap,Tidak Siap,62.1875,Tidak Siap,58.74505913
+4093,21,63,64,63,Tidak Siap,Tidak Siap,62,Tidak Siap,58.34534282
+3246,23,85,91,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4553,14,90,51,66,Cukup Siap,Cukup Siap,65.99280576,Tidak Siap,62.93376062
+2925,22,91,61,70,Siap,Cukup Siap,67,Cukup Siap,67
+1084,22,97,88,72,Siap,Siap,73.42857143,Siap,84.71454653
+5302,25,91,92,72,Siap,Siap,74.14893617,Siap,85.51800946
+4160,20,79,79,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5538,13,93,51,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3286,18,72,61,61,Tidak Siap,Tidak Siap,62.19607843,Tidak Siap,58.85556148
+17,22,70,82,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6316,34,82,87,75,Siap,Siap,72.55555556,Siap,83.83117057
+5038,30,70,57,65,Cukup Siap,Cukup Siap,65.5,Tidak Siap,61.72187798
+5317,19,70,92,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6206,18,97,67,70,Siap,Cukup Siap,67,Cukup Siap,67
+1328,13,67,80,62,Tidak Siap,Tidak Siap,60.91304348,Tidak Siap,57.39398297
+5381,16,93,81,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4161,23,65,57,65,Cukup Siap,Tidak Siap,60,Tidak Siap,56.42853881
+1973,21,95,87,70,Siap,Siap,72.55555556,Siap,83.83117057
+4084,28,87,95,73,Siap,Siap,71.95238095,Siap,80.61942863
+2168,19,72,96,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+4279,22,64,59,64,Tidak Siap,Tidak Siap,60,Tidak Siap,56.32065868
+5333,27,69,93,67,Cukup Siap,Cukup Siap,67.86956522,Siap,75.25212448
+2509,12,72,79,64,Tidak Siap,Tidak Siap,62.5,Tidak Siap,58.85556148
+5345,30,67,97,69,Siap,Cukup Siap,67,Cukup Siap,67
+96,22,64,98,62,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+2510,23,81,74,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3159,22,98,93,73,Siap,Siap,75,Siap,86.63526547
+5562,16,99,60,71,Siap,Cukup Siap,67,Cukup Siap,67
+4986,19,96,71,70,Siap,Cukup Siap,67,Cukup Siap,67
+2722,14,61,62,60,Tidak Siap,Tidak Siap,60.76712329,Tidak Siap,57.43620843
+2647,12,70,93,62,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+3149,15,88,95,70,Siap,Cukup Siap,68.8343949,Siap,81.42325958
+4028,30,91,62,73,Siap,Cukup Siap,67.88888889,Siap,78.1017158
+6415,16,82,91,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2112,20,90,65,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3017,3,83,59,63,Tidak Siap,Tidak Siap,60,Tidak Siap,56.59455006
+2851,25,95,77,71,Siap,Cukup Siap,67,Cukup Siap,67
+3707,28,95,52,72,Siap,Cukup Siap,67,Cukup Siap,67
+3053,15,78,81,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+5482,20,86,97,67,Cukup Siap,Cukup Siap,68.6,Siap,77.10387142
+4545,24,89,69,70,Siap,Cukup Siap,67,Cukup Siap,67
+2859,21,94,71,69,Siap,Cukup Siap,67,Cukup Siap,67
+2684,22,72,67,67,Cukup Siap,Cukup Siap,65.11827957,Tidak Siap,60.18379579
+1599,16,93,55,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6080,29,96,95,75,Siap,Siap,75,Siap,85.17726762
+2594,25,72,89,71,Siap,Cukup Siap,67,Cukup Siap,67
+6421,15,79,88,69,Siap,Cukup Siap,67,Cukup Siap,67
+93,18,97,75,69,Siap,Cukup Siap,67,Cukup Siap,67
+3538,20,79,85,69,Siap,Cukup Siap,67,Cukup Siap,67
+5328,23,73,85,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6375,27,74,51,68,Cukup Siap,Tidak Siap,64.45454545,Tidak Siap,60.39178204
+393,31,86,66,75,Siap,Cukup Siap,67.64516129,Siap,77.10387142
+5374,23,92,100,72,Siap,Siap,75,Siap,86.3858738
+4692,26,79,97,69,Siap,Cukup Siap,67,Cukup Siap,67
+3782,14,62,79,62,Tidak Siap,Tidak Siap,61.5,Tidak Siap,57.83779279
+1400,14,70,88,64,Tidak Siap,Cukup Siap,66.42105263,Tidak Siap,63.28103974
+2543,18,91,63,68,Cukup Siap,Cukup Siap,66.63157895,Tidak Siap,64.42907498
+3995,20,68,55,63,Tidak Siap,Tidak Siap,60,Tidak Siap,56.53867562
+4930,27,87,56,72,Siap,Cukup Siap,67,Cukup Siap,67
+1964,23,77,72,69,Siap,Cukup Siap,67,Cukup Siap,67
+435,20,72,90,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4043,22,82,67,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2825,30,70,83,71,Siap,Cukup Siap,67.56074766,Siap,76.37870964
+982,14,62,100,62,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+3299,27,86,74,71,Siap,Cukup Siap,67.96969697,Siap,76.08566906
+2441,28,65,59,67,Cukup Siap,Tidak Siap,62.33333333,Tidak Siap,58.88352855
+1425,8,88,92,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4656,18,67,73,62,Tidak Siap,Tidak Siap,64.94117647,Tidak Siap,61.85310187
+561,32,93,93,75,Siap,Siap,75,Siap,85.81960871
+1858,22,99,65,71,Siap,Cukup Siap,67,Cukup Siap,67
+1730,19,61,74,62,Tidak Siap,Cukup Siap,65.93939394,Tidak Siap,63.74764123
+2389,26,68,98,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2388,25,92,72,71,Siap,Cukup Siap,67,Cukup Siap,67
+4607,23,95,92,71,Siap,Siap,75,Siap,86.43616002
+2521,38,86,88,74,Siap,Siap,73.79245283,Siap,84.54566333
+324,14,96,69,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3478,27,85,66,70,Siap,Cukup Siap,67,Cukup Siap,67
+1839,19,70,67,67,Cukup Siap,Tidak Siap,63.77184466,Tidak Siap,60.18379579
+549,16,73,58,64,Tidak Siap,Tidak Siap,61.63106796,Tidak Siap,59.51875601
+2799,22,86,56,69,Siap,Cukup Siap,67,Cukup Siap,67
+5501,23,94,58,71,Siap,Cukup Siap,67,Cukup Siap,67
+2476,19,62,82,62,Tidak Siap,Cukup Siap,65.67088608,Tidak Siap,63.40037201
+2742,20,73,93,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6530,23,90,87,72,Siap,Siap,70.6809816,Siap,83.83117057
+6408,17,76,94,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2876,14,87,61,65,Cukup Siap,Tidak Siap,64.8125,Tidak Siap,59.15306797
+6367,6,84,88,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3102,30,77,70,67,Cukup Siap,Cukup Siap,66.475,Tidak Siap,63.45334836
+2387,14,90,60,69,Siap,Cukup Siap,65.99280576,Tidak Siap,62.93376062
+611,20,81,53,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+2765,25,72,52,66,Cukup Siap,Tidak Siap,62.5,Tidak Siap,58.85556148
+4520,17,82,59,68,Cukup Siap,Tidak Siap,64,Tidak Siap,60.54896875
+263,14,83,82,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5168,15,64,84,59,Tidak Siap,Tidak Siap,64.36752137,Tidak Siap,59.53771688
+23,11,78,100,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3207,25,65,94,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+239,25,87,74,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4528,20,62,80,62,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+3613,22,91,85,71,Siap,Siap,69.82352941,Siap,81.39487573
+3539,19,70,90,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1485,26,64,91,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5842,11,68,87,62,Tidak Siap,Tidak Siap,64.86111111,Tidak Siap,61.96180254
+6223,31,88,83,72,Siap,Siap,71.07385348,Siap,82.40095693
+3206,15,81,68,65,Cukup Siap,Cukup Siap,65.40909091,Tidak Siap,60.94312241
+2663,14,92,58,69,Siap,Cukup Siap,67,Cukup Siap,67
+5281,24,61,94,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+132,14,66,96,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+3408,19,65,60,63,Tidak Siap,Tidak Siap,60,Tidak Siap,56.65094162
+2268,17,78,51,63,Tidak Siap,Tidak Siap,64,Tidak Siap,60.54896875
+3877,21,75,70,69,Siap,Cukup Siap,66.04109589,Tidak Siap,62.83667194
+3105,22,82,54,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+491,29,78,92,70,Siap,Siap,71,Siap,81.95466922
+503,23,80,91,70,Siap,Cukup Siap,67,Cukup Siap,67
+3555,20,93,97,71,Siap,Siap,75,Siap,86.23374354
+3519,7,60,69,59,Tidak Siap,Tidak Siap,60,Tidak Siap,56.76521873
+2080,20,83,51,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6014,23,81,59,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+764,27,67,90,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2526,23,64,68,66,Cukup Siap,Tidak Siap,64.30769231,Tidak Siap,60.94312241
+2877,16,68,85,65,Cukup Siap,Cukup Siap,65.075,Tidak Siap,60.12719447
+3978,23,71,50,65,Cukup Siap,Tidak Siap,61.84210526,Tidak Siap,58.17460982
+3497,20,72,89,62,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+1632,16,96,50,69,Siap,Cukup Siap,67,Cukup Siap,67
+5013,19,79,76,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2902,17,82,65,68,Cukup Siap,Cukup Siap,65.2972973,Tidak Siap,60.54896875
+6404,23,68,80,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5227,22,77,71,67,Cukup Siap,Cukup Siap,66.41666667,Tidak Siap,64.61885466
+1488,11,89,63,65,Cukup Siap,Cukup Siap,65.47826087,Tidak Siap,61.56258452
+2183,28,74,96,69,Siap,Cukup Siap,68.33333333,Siap,79.7758216
+5478,17,85,87,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3732,8,84,56,61,Tidak Siap,Tidak Siap,60,Tidak Siap,56.68878502
+2131,20,87,89,68,Cukup Siap,Siap,69.5,Siap,80.5117449
+5673,37,79,95,73,Siap,Siap,75,Siap,86.46957869
+1360,20,74,69,68,Cukup Siap,Cukup Siap,65.75,Tidak Siap,61.56258452
+6125,15,67,59,59,Tidak Siap,Tidak Siap,60,Tidak Siap,56.73642887
+3196,24,77,64,69,Siap,Cukup Siap,66.38235294,Tidak Siap,64.17709917
+5416,18,76,82,67,Cukup Siap,Cukup Siap,65.81690141,Tidak Siap,62.23822834
+1468,13,73,51,63,Tidak Siap,Tidak Siap,60.62686567,Tidak Siap,57.76097764
+6212,17,64,60,61,Tidak Siap,Tidak Siap,60,Tidak Siap,56.88139746
+535,20,84,57,69,Siap,Cukup Siap,67,Cukup Siap,67
+2345,27,68,52,66,Cukup Siap,Tidak Siap,61.16666667,Tidak Siap,57.76097764
+401,16,62,79,63,Tidak Siap,Tidak Siap,63.11111111,Tidak Siap,59.51875601
+2053,18,99,51,71,Siap,Cukup Siap,67,Cukup Siap,67
+6238,15,86,99,70,Siap,Cukup Siap,67.95238095,Siap,77.10387142
+6426,15,78,63,65,Cukup Siap,Tidak Siap,63.69811321,Tidak Siap,58.62586586
+4438,18,75,87,67,Cukup Siap,Cukup Siap,66.31858407,Tidak Siap,61.96180254
+2210,12,68,98,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1669,23,73,78,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1038,21,77,70,68,Cukup Siap,Cukup Siap,66.32258065,Tidak Siap,64.17709917
+1406,11,97,83,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4979,7,79,85,62,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+6110,26,90,81,71,Siap,Cukup Siap,67,Cukup Siap,67
+3193,16,89,96,69,Siap,Siap,69.28571429,Siap,81.75932439
+6200,17,89,82,70,Siap,Cukup Siap,67,Cukup Siap,67
+5121,17,98,68,72,Siap,Cukup Siap,67,Cukup Siap,67
+3357,7,62,51,58,Tidak Siap,Tidak Siap,60,Tidak Siap,56.32065868
+80,19,69,82,65,Cukup Siap,Cukup Siap,65.93939394,Tidak Siap,63.40037201
+2574,36,96,96,75,Siap,Siap,75,Siap,86.63526547
+4975,12,85,78,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2596,16,62,74,62,Tidak Siap,Tidak Siap,63.11111111,Tidak Siap,59.51875601
+5594,27,98,82,74,Siap,Cukup Siap,68.33333333,Siap,76.08566906
+6042,33,61,96,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3014,16,94,85,68,Cukup Siap,Cukup Siap,68.8,Siap,81.39487573
+1840,19,81,100,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6272,19,73,85,65,Cukup Siap,Cukup Siap,66.48893805,Tidak Siap,62.55953787
+1235,30,73,100,72,Siap,Siap,69.66666667,Siap,82.22002158
+3749,11,94,61,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3846,27,91,57,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5099,20,78,80,70,Siap,Cukup Siap,67,Cukup Siap,67
+6511,25,66,99,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3856,12,61,92,60,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+2618,23,87,98,72,Siap,Siap,70,Siap,80.5117449
+3377,14,62,73,61,Tidak Siap,Tidak Siap,61.47368421,Tidak Siap,57.80029326
+5967,27,73,97,67,Cukup Siap,Cukup Siap,67.71641791,Siap,76.08566906
+1544,16,72,58,62,Tidak Siap,Tidak Siap,61.4893617,Tidak Siap,59.23430607
+2842,29,64,74,69,Siap,Cukup Siap,67,Cukup Siap,67
+4393,17,70,82,64,Tidak Siap,Tidak Siap,64.82758621,Tidak Siap,60.54896875
+2138,13,96,51,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5035,34,92,68,75,Siap,Siap,71.92307692,Siap,83.42253349
+5785,24,95,66,71,Siap,Cukup Siap,67,Cukup Siap,67
+4125,13,77,69,67,Cukup Siap,Tidak Siap,64.34482759,Tidak Siap,61.85310187
+3785,17,87,94,70,Siap,Cukup Siap,68.5483871,Siap,80.5117449
+1161,34,98,79,75,Siap,Siap,75,Siap,86.09703937
+4837,15,89,73,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+538,26,65,53,64,Tidak Siap,Tidak Siap,60,Tidak Siap,56.76521873
+4299,15,77,52,64,Tidak Siap,Tidak Siap,61.86666667,Tidak Siap,58.62586586
+5563,24,91,52,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3298,13,73,60,65,Cukup Siap,Tidak Siap,60.62686567,Tidak Siap,57.76097764
+5579,20,81,54,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+625,17,63,92,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+5289,25,73,54,67,Cukup Siap,Tidak Siap,63.18181818,Tidak Siap,59.58207717
+2943,19,89,74,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2650,15,83,98,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4427,15,98,89,68,Cukup Siap,Siap,69.26771654,Siap,80.23969125
+5677,28,73,96,70,Siap,Cukup Siap,68.33333333,Siap,79.7758216
+496,14,89,73,70,Siap,Cukup Siap,67,Cukup Siap,67
+4055,21,60,78,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+3946,23,68,91,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3979,14,94,71,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1918,19,96,70,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1807,23,91,98,70,Siap,Siap,74.2,Siap,85.64806939
+4605,18,98,53,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1046,24,89,99,73,Siap,Siap,72.33333333,Siap,83.71974792
+1405,15,83,91,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+1421,26,93,85,73,Siap,Siap,70.6,Siap,81.39487573
+1385,22,79,96,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+381,16,71,51,61,Tidak Siap,Tidak Siap,61.25,Tidak Siap,58.79866836
+6318,26,71,91,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3467,21,74,55,65,Cukup Siap,Tidak Siap,63.88888889,Tidak Siap,60.39178204
+4189,20,64,53,65,Cukup Siap,Tidak Siap,60,Tidak Siap,56.53867562
+5715,17,72,94,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1499,24,72,95,69,Siap,Cukup Siap,67,Cukup Siap,67
+3651,23,74,67,66,Cukup Siap,Cukup Siap,65.33663366,Tidak Siap,60.28131076
+3426,22,83,53,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5439,20,79,83,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6377,20,99,80,71,Siap,Cukup Siap,67,Cukup Siap,67
+3250,24,99,51,70,Siap,Cukup Siap,67,Cukup Siap,67
+2576,29,66,66,68,Cukup Siap,Cukup Siap,65.25,Tidak Siap,60.17410303
+3378,23,60,56,61,Tidak Siap,Tidak Siap,60,Tidak Siap,56.42853881
+5123,20,89,70,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3438,12,67,77,64,Tidak Siap,Tidak Siap,60,Tidak Siap,56.46498587
+3399,18,86,88,68,Cukup Siap,Cukup Siap,67.65934066,Siap,77.10387142
+88,17,86,97,71,Siap,Cukup Siap,67.88888889,Siap,77.10387142
+3296,30,62,63,68,Cukup Siap,Cukup Siap,65.6,Tidak Siap,61.72187798
+833,15,71,60,63,Tidak Siap,Tidak Siap,61.22807018,Tidak Siap,58.38159615
+6120,19,97,78,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1056,20,99,75,70,Siap,Cukup Siap,67,Cukup Siap,67
+156,31,92,76,72,Siap,Siap,73.66666667,Siap,84.80556481
+1694,21,61,90,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+1153,12,79,55,62,Tidak Siap,Tidak Siap,60,Tidak Siap,56.41037939
+5253,11,82,88,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+5195,17,61,75,62,Tidak Siap,Tidak Siap,64,Tidak Siap,60.54896875
+6368,15,89,55,66,Cukup Siap,Cukup Siap,65.65384615,Tidak Siap,61.56258452
+1197,23,76,57,66,Cukup Siap,Cukup Siap,65.38461538,Tidak Siap,62.56379782
+198,20,81,51,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5307,15,72,80,65,Cukup Siap,Tidak Siap,64.26086957,Tidak Siap,58.85556148
+3622,8,95,73,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4907,13,89,98,67,Cukup Siap,Cukup Siap,67.84210526,Siap,76.08566906
+1509,29,62,53,65,Cukup Siap,Tidak Siap,63.5,Tidak Siap,60.17410303
+756,23,74,100,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5928,27,95,94,74,Siap,Siap,75,Siap,85.60818129
+5418,17,72,96,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6195,19,74,82,66,Cukup Siap,Cukup Siap,66.23913043,Tidak Siap,63.30090543
+1411,23,68,92,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5671,20,99,97,73,Siap,Siap,75,Siap,86.23374354
+4824,20,61,99,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3199,23,87,81,70,Siap,Cukup Siap,67,Cukup Siap,67
+4962,19,95,86,67,Cukup Siap,Siap,70.30464716,Siap,82.76939128
+622,31,63,86,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4851,35,64,85,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5273,24,88,94,69,Siap,Siap,71.23529412,Siap,82.40095693
+4340,26,69,90,71,Siap,Cukup Siap,67,Cukup Siap,67
+3802,13,98,71,70,Siap,Cukup Siap,67,Cukup Siap,67
+334,26,95,77,70,Siap,Cukup Siap,67,Cukup Siap,67
+681,13,90,63,64,Tidak Siap,Cukup Siap,66.2513369,Tidak Siap,62.93376062
+3161,23,89,85,68,Cukup Siap,Cukup Siap,68.97260274,Siap,81.39487573
+6117,15,74,60,66,Cukup Siap,Tidak Siap,61.4,Tidak Siap,59.07187729
+1175,18,74,78,65,Cukup Siap,Cukup Siap,65.75,Tidak Siap,61.56258452
+733,10,96,99,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4260,26,76,59,65,Cukup Siap,Cukup Siap,65.25,Tidak Siap,62.42038875
+1397,14,68,76,65,Cukup Siap,Tidak Siap,61.47368421,Tidak Siap,57.80029326
+842,13,97,70,71,Siap,Cukup Siap,67,Cukup Siap,67
+5555,11,97,91,69,Siap,Cukup Siap,67,Cukup Siap,67
+6509,29,77,68,67,Cukup Siap,Cukup Siap,66.5625,Tidak Siap,62.90486989
+2245,21,98,70,72,Siap,Cukup Siap,67,Cukup Siap,67
+1756,19,91,52,66,Cukup Siap,Cukup Siap,66.41176471,Tidak Siap,64.580964
+465,19,65,91,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2024,2,98,80,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4486,23,85,99,71,Siap,Cukup Siap,67,Cukup Siap,67
+208,23,81,84,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2392,11,97,60,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4367,20,95,62,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3002,18,86,64,66,Cukup Siap,Cukup Siap,66.00943396,Tidak Siap,61.56258452
+3279,23,61,85,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+472,11,94,66,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6210,26,66,82,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6050,28,73,54,67,Cukup Siap,Tidak Siap,64.66666667,Tidak Siap,60.0259464
+1789,28,89,71,70,Siap,Cukup Siap,68.15662651,Siap,79.7758216
+957,23,95,75,73,Siap,Cukup Siap,67,Cukup Siap,67
+3761,20,79,59,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+4617,3,99,68,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4481,22,95,59,69,Siap,Cukup Siap,67,Cukup Siap,67
+6172,18,79,92,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4763,22,74,61,65,Cukup Siap,Tidak Siap,64.29032258,Tidak Siap,60.39178204
+3686,35,68,64,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3407,21,79,81,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+676,13,70,59,63,Tidak Siap,Tidak Siap,60.6,Tidak Siap,57.1552381
+5114,19,65,74,66,Cukup Siap,Cukup Siap,65.93939394,Tidak Siap,63.74764123
+1407,29,86,84,72,Siap,Siap,70.04347826,Siap,80.27213506
+3706,17,67,71,63,Tidak Siap,Tidak Siap,63.36,Tidak Siap,60.54896875
+1737,14,94,83,71,Siap,Cukup Siap,67.85714286,Siap,75.8652073
+2440,30,69,92,68,Cukup Siap,Cukup Siap,67.86956522,Siap,75.979372
+5169,13,81,85,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+2291,26,98,73,70,Siap,Cukup Siap,67,Cukup Siap,67
+1103,19,67,75,65,Cukup Siap,Cukup Siap,65.93939394,Tidak Siap,63.74764123
+3951,15,73,61,63,Tidak Siap,Tidak Siap,61.96261682,Tidak Siap,59.07187729
+1652,21,69,62,65,Cukup Siap,Tidak Siap,61.85294118,Tidak Siap,57.28288828
+805,18,64,68,62,Tidak Siap,Tidak Siap,62.73170732,Tidak Siap,60.94312241
+5367,18,93,80,69,Siap,Cukup Siap,67,Cukup Siap,67
+2874,20,89,82,72,Siap,Cukup Siap,67,Cukup Siap,67
+5490,18,79,74,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+5972,24,86,88,69,Siap,Cukup Siap,68.13207547,Siap,77.10387142
+5758,17,66,89,63,Tidak Siap,Cukup Siap,66.53719008,Tidak Siap,64.63665305
+5440,16,76,79,65,Cukup Siap,Cukup Siap,65.92307692,Tidak Siap,62.13038698
+4449,29,71,86,69,Siap,Cukup Siap,67.9375,Siap,81.37596252
+2154,12,96,71,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5605,21,77,65,64,Tidak Siap,Cukup Siap,66.37313433,Tidak Siap,64.0246061
+5789,21,70,83,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2523,18,96,75,72,Siap,Cukup Siap,67,Cukup Siap,67
+865,18,73,88,65,Cukup Siap,Cukup Siap,66.52136752,Tidak Siap,63.14590518
+960,24,64,85,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2916,19,98,67,70,Siap,Cukup Siap,67,Cukup Siap,67
+5087,23,87,87,73,Siap,Cukup Siap,68.875,Siap,80.5117449
+4328,30,88,64,73,Siap,Cukup Siap,68.04489796,Siap,81.01862578
+6385,28,90,75,70,Siap,Cukup Siap,68.71428571,Siap,79.7758216
+3334,28,83,61,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4834,9,78,98,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+4151,27,77,86,70,Siap,Cukup Siap,67.65024631,Siap,77.14780233
+5954,23,99,89,73,Siap,Siap,74.24137931,Siap,85.45461552
+6577,14,73,57,64,Tidak Siap,Tidak Siap,61.06329114,Tidak Siap,58.4864169
+4507,22,95,69,70,Siap,Cukup Siap,67,Cukup Siap,67
+6382,17,79,78,70,Siap,Cukup Siap,67,Cukup Siap,67
+1090,20,64,82,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+2163,27,83,94,72,Siap,Cukup Siap,68.33333333,Siap,76.08566906
+5941,25,65,84,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4767,18,65,83,64,Tidak Siap,Cukup Siap,65.05227656,Tidak Siap,61.4424058
+37,8,99,54,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2370,19,62,94,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2029,17,82,56,66,Cukup Siap,Tidak Siap,64,Tidak Siap,60.54896875
+5567,24,76,83,69,Siap,Cukup Siap,67,Cukup Siap,67
+296,25,73,69,66,Cukup Siap,Cukup Siap,65.76470588,Tidak Siap,61.56258452
+2254,12,69,92,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+1357,22,72,70,64,Tidak Siap,Cukup Siap,66.07894737,Tidak Siap,62.87735036
+5363,14,69,71,64,Tidak Siap,Tidak Siap,62.19767442,Tidak Siap,57.83779279
+534,16,66,87,64,Tidak Siap,Cukup Siap,65.88405797,Tidak Siap,61.96180254
+5557,26,77,61,67,Cukup Siap,Cukup Siap,66.16,Tidak Siap,64.05928991
+1416,20,90,74,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2821,25,88,95,72,Siap,Siap,71.23529412,Siap,82.40095693
+5105,21,75,75,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1436,19,79,59,66,Cukup Siap,Cukup Siap,65.93939394,Tidak Siap,63.74764123
+468,17,83,80,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5903,26,63,76,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+755,36,76,96,71,Siap,Siap,73.15384615,Siap,84.71373999
+6155,23,74,93,70,Siap,Cukup Siap,67,Cukup Siap,67
+3816,18,96,92,71,Siap,Siap,72.64705882,Siap,84.17788274
+5655,15,74,71,61,Tidak Siap,Tidak Siap,64.51818182,Tidak Siap,60.39178204
+4519,15,96,54,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2094,26,62,69,66,Cukup Siap,Tidak Siap,64.94117647,Tidak Siap,61.85310187
+4099,20,92,93,72,Siap,Siap,75,Siap,86.23374354
+5284,30,99,70,74,Siap,Siap,70.42857143,Siap,83.53368494
+4878,16,98,100,69,Siap,Siap,70.55555556,Siap,81.75932439
+3039,19,79,66,67,Cukup Siap,Cukup Siap,66.23913043,Tidak Siap,63.30090543
+4402,15,92,69,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6044,21,97,80,72,Siap,Cukup Siap,67,Cukup Siap,67
+3795,18,89,52,69,Siap,Cukup Siap,65.6,Tidak Siap,61.56258452
+6351,14,84,86,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4897,13,76,97,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3660,18,71,71,65,Cukup Siap,Tidak Siap,64.92079208,Tidak Siap,61.85310187
+5010,30,100,90,74,Siap,Siap,75,Siap,85.39402623
+5669,28,99,88,75,Siap,Siap,73.76923077,Siap,84.11727222
+4527,25,85,59,70,Siap,Cukup Siap,67,Cukup Siap,67
+1825,23,91,57,69,Siap,Cukup Siap,67,Cukup Siap,67
+1832,26,99,94,74,Siap,Siap,75,Siap,85.81960871
+3842,26,64,91,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+346,11,76,71,62,Tidak Siap,Tidak Siap,64.51612903,Tidak Siap,62.56379782
+5398,9,90,65,64,Tidak Siap,Cukup Siap,66.06666667,Tidak Siap,62.83667194
+5841,13,88,68,67,Cukup Siap,Cukup Siap,65.68544601,Tidak Siap,60.34034499
+1559,18,78,59,64,Tidak Siap,Tidak Siap,64.94117647,Tidak Siap,61.85310187
+3217,17,67,94,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4038,20,71,75,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+811,17,78,64,65,Cukup Siap,Cukup Siap,65.13609467,Tidak Siap,60.54896875
+3757,32,61,69,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3980,28,62,85,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+157,23,75,71,65,Cukup Siap,Cukup Siap,66.44444444,Tidak Siap,64.39721657
+351,29,77,85,69,Siap,Cukup Siap,68.41176471,Siap,81.65664497
+2899,22,88,58,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2318,17,86,62,66,Cukup Siap,Cukup Siap,65.40101523,Tidak Siap,60.54896875
+996,31,96,93,75,Siap,Siap,75,Siap,85.60818129
+5532,28,70,96,67,Cukup Siap,Cukup Siap,68.42857143,Siap,79.04506104
+2225,28,80,61,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5721,30,84,66,70,Siap,Cukup Siap,67,Cukup Siap,67
+1666,14,78,80,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+544,5,84,93,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6359,11,100,58,70,Siap,Cukup Siap,67,Cukup Siap,67
+6220,27,76,55,69,Siap,Cukup Siap,65.44444444,Tidak Siap,62.13038698
+3464,21,83,89,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2273,20,78,77,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4629,23,99,68,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5375,24,80,99,69,Siap,Cukup Siap,67,Cukup Siap,67
+2746,21,72,80,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1193,22,65,66,65,Cukup Siap,Tidak Siap,63.11111111,Tidak Siap,59.51875601
+1782,11,81,63,66,Cukup Siap,Tidak Siap,61.47368421,Tidak Siap,57.80029326
+5725,13,73,93,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1223,22,64,73,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1244,16,71,69,65,Cukup Siap,Tidak Siap,63.35416667,Tidak Siap,59.51875601
+1340,21,66,62,63,Tidak Siap,Tidak Siap,60.96551724,Tidak Siap,57.28288828
+3195,9,87,71,60,Tidak Siap,Cukup Siap,66.3,Tidak Siap,63.93302959
+3121,16,84,51,66,Cukup Siap,Tidak Siap,63.11111111,Tidak Siap,59.51875601
+5619,19,99,79,70,Siap,Cukup Siap,67,Cukup Siap,67
+2584,27,90,96,72,Siap,Siap,73.46153846,Siap,84.29083545
+5150,34,79,79,70,Siap,Cukup Siap,67,Cukup Siap,67
+3477,7,61,76,60,Tidak Siap,Tidak Siap,60,Tidak Siap,56.39230298
+469,17,85,94,69,Siap,Cukup Siap,67,Cukup Siap,67
+6568,21,84,87,69,Siap,Cukup Siap,67,Cukup Siap,67
+2885,17,72,65,67,Cukup Siap,Tidak Siap,63.24637681,Tidak Siap,59.23430607
+79,8,61,54,60,Tidak Siap,Tidak Siap,60,Tidak Siap,56.32065868
+167,31,84,87,71,Siap,Siap,71.25531915,Siap,83.83117057
+6309,20,86,57,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1174,15,75,65,66,Cukup Siap,Tidak Siap,63.17791411,Tidak Siap,58.91330197
+1181,28,64,56,64,Tidak Siap,Tidak Siap,62.33333333,Tidak Siap,58.88352855
+5999,13,72,56,64,Tidak Siap,Tidak Siap,60.61764706,Tidak Siap,57.52904243
+4989,34,91,98,72,Siap,Siap,75,Siap,86.13134418
+1498,26,67,62,63,Tidak Siap,Tidak Siap,61.27272727,Tidak Siap,57.75622347
+3862,20,91,61,72,Siap,Cukup Siap,67,Cukup Siap,67
+6226,11,70,98,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+179,36,71,56,69,Siap,Cukup Siap,67,Cukup Siap,67
+378,33,76,92,72,Siap,Siap,73.15384615,Siap,84.71373999
+4672,23,68,53,66,Cukup Siap,Tidak Siap,60,Tidak Siap,56.42853881
+4969,29,72,68,67,Cukup Siap,Cukup Siap,66.125,Tidak Siap,60.17410303
+3765,20,72,90,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+683,23,81,67,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+752,14,98,51,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3150,25,93,60,70,Siap,Cukup Siap,67,Cukup Siap,67
+3107,23,76,93,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2513,18,86,60,88,Siap,Cukup Siap,65.25,Tidak Siap,61.56258452
+1921,24,71,93,69,Siap,Cukup Siap,67,Cukup Siap,67
+2304,32,95,58,75,Siap,Cukup Siap,67,Cukup Siap,67
+800,26,96,64,72,Siap,Cukup Siap,67,Cukup Siap,67
+1480,24,71,74,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2323,30,90,67,74,Siap,Cukup Siap,68.71428571,Siap,82.22002158
+4810,25,60,71,63,Tidak Siap,Cukup Siap,66.25531915,Tidak Siap,64.580964
+3870,12,99,71,70,Siap,Cukup Siap,67,Cukup Siap,67
+4574,16,62,73,62,Tidak Siap,Tidak Siap,63.11111111,Tidak Siap,59.51875601
+50,22,71,65,64,Tidak Siap,Tidak Siap,64.11764706,Tidak Siap,58.91330197
+3755,8,86,98,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4917,18,97,95,72,Siap,Siap,72.64705882,Siap,84.17788274
+2751,29,98,86,73,Siap,Siap,73.11764706,Siap,82.22455178
+3543,14,67,66,57,Tidak Siap,Tidak Siap,61.07692308,Tidak Siap,58.4864169
+1702,24,75,75,69,Siap,Cukup Siap,67,Cukup Siap,67
+373,26,96,63,72,Siap,Cukup Siap,67,Cukup Siap,67
+6291,29,61,61,64,Tidak Siap,Tidak Siap,64.13636364,Tidak Siap,60.17410303
+4463,27,81,98,70,Siap,Cukup Siap,68.33333333,Siap,76.08566906
+5176,12,69,53,64,Tidak Siap,Tidak Siap,60,Tidak Siap,56.42853881
+308,23,79,97,69,Siap,Cukup Siap,67,Cukup Siap,67
+4333,21,96,71,70,Siap,Cukup Siap,67,Cukup Siap,67
+585,21,82,54,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2572,18,79,58,65,Cukup Siap,Tidak Siap,64.94117647,Tidak Siap,61.85310187
+5850,21,92,76,70,Siap,Cukup Siap,67,Cukup Siap,67
+1219,33,89,99,75,Siap,Siap,75,Siap,85.60818129
+5230,31,79,98,72,Siap,Siap,73.66666667,Siap,84.80556481
+1049,28,89,90,73,Siap,Siap,73.0952381,Siap,83.14791451
+5761,23,95,80,70,Siap,Cukup Siap,67,Cukup Siap,67
+5997,13,86,80,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2926,19,84,67,68,Cukup Siap,Cukup Siap,66.22794118,Tidak Siap,63.18807308
+3289,18,69,84,65,Cukup Siap,Cukup Siap,65.7007874,Tidak Siap,61.15966886
+6271,24,92,94,73,Siap,Siap,75,Siap,86.23374354
+5198,15,60,63,58,Tidak Siap,Tidak Siap,61.05660377,Tidak Siap,58.10549227
+6484,24,91,56,70,Siap,Cukup Siap,67,Cukup Siap,67
+1650,23,97,81,72,Siap,Cukup Siap,67,Cukup Siap,67
+3163,16,87,56,65,Cukup Siap,Tidak Siap,64.78481013,Tidak Siap,59.93158987
+2499,22,63,63,62,Tidak Siap,Tidak Siap,61.47368421,Tidak Siap,57.80029326
+5471,22,72,78,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6531,23,96,70,71,Siap,Cukup Siap,67,Cukup Siap,67
+4535,16,74,80,64,Tidak Siap,Cukup Siap,65.35294118,Tidak Siap,60.39178204
+6253,22,85,96,69,Siap,Cukup Siap,67,Cukup Siap,67
+1545,23,64,80,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1375,19,69,67,66,Cukup Siap,Tidak Siap,63.42045455,Tidak Siap,60.18379579
+322,15,87,80,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+248,31,84,87,71,Siap,Siap,71.25531915,Siap,83.83117057
+1965,21,63,74,61,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+4258,19,88,76,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5668,10,76,79,62,Tidak Siap,Cukup Siap,65.38461538,Tidak Siap,62.56379782
+1926,5,79,89,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1047,11,69,93,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+5429,9,65,89,61,Tidak Siap,Cukup Siap,66.3362069,Tidak Siap,64.89265803
+3094,15,67,94,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+3142,19,96,95,73,Siap,Siap,73.78787879,Siap,85.26576402
+3095,28,76,99,70,Siap,Cukup Siap,68.6,Siap,79.7758216
+91,26,70,75,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+6166,27,80,84,68,Cukup Siap,Cukup Siap,68.02325581,Siap,76.81484268
+318,22,63,85,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1034,17,98,94,71,Siap,Siap,71.57142857,Siap,83.03024793
+4316,13,67,70,60,Tidak Siap,Tidak Siap,60.67741935,Tidak Siap,57.39398297
+3540,22,88,70,69,Siap,Cukup Siap,67,Cukup Siap,67
+3336,12,68,52,63,Tidak Siap,Tidak Siap,60,Tidak Siap,56.32065868
+1941,18,83,76,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5812,21,91,66,70,Siap,Cukup Siap,67,Cukup Siap,67
+706,12,72,67,63,Tidak Siap,Tidak Siap,61.50537634,Tidak Siap,59.38096191
+4013,21,71,58,65,Cukup Siap,Tidak Siap,61.84210526,Tidak Siap,58.17460982
+6171,21,62,86,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2603,13,79,92,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1192,16,66,79,66,Cukup Siap,Tidak Siap,63.11111111,Tidak Siap,59.51875601
+1315,12,67,76,62,Tidak Siap,Tidak Siap,60,Tidak Siap,56.39230298
+6211,21,70,90,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+6115,14,79,81,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3130,19,87,54,66,Cukup Siap,Cukup Siap,66.04545455,Tidak Siap,62.99000291
+712,17,73,92,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1600,19,78,56,65,Cukup Siap,Cukup Siap,65.93939394,Tidak Siap,63.74764123
+5603,26,74,62,66,Cukup Siap,Tidak Siap,64.6,Tidak Siap,60.39178204
+6236,16,73,75,66,Cukup Siap,Tidak Siap,64.96116505,Tidak Siap,59.58207717
+265,13,78,88,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5340,14,74,66,63,Tidak Siap,Tidak Siap,62.8,Tidak Siap,59.51875601
+2932,15,69,52,61,Tidak Siap,Tidak Siap,60.53435115,Tidak Siap,57.36169055
+2540,16,95,68,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3318,27,75,86,69,Siap,Cukup Siap,67.50094877,Siap,77.14780233
+3971,13,73,59,63,Tidak Siap,Tidak Siap,60.62686567,Tidak Siap,57.76097764
+4366,17,75,73,63,Tidak Siap,Cukup Siap,65.57627119,Tidak Siap,61.10222102
+14,10,78,74,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2642,15,77,63,62,Tidak Siap,Tidak Siap,63.24637681,Tidak Siap,58.62586586
+2922,19,79,68,68,Cukup Siap,Cukup Siap,66.21641791,Tidak Siap,63.40037201
+747,15,73,93,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+8,17,94,80,69,Siap,Cukup Siap,67,Cukup Siap,67
+3103,26,91,65,70,Siap,Cukup Siap,67,Cukup Siap,67
+2417,22,75,84,69,Siap,Cukup Siap,67,Cukup Siap,67
+332,20,69,63,64,Tidak Siap,Tidak Siap,62.29850746,Tidak Siap,57.80029326
+2952,23,75,66,67,Cukup Siap,Cukup Siap,65.6,Tidak Siap,61.10222102
+1393,21,98,95,71,Siap,Siap,75,Siap,86.43616002
+4471,28,98,72,74,Siap,Siap,69.66666667,Siap,79.7758216
+4094,27,90,82,71,Siap,Cukup Siap,67.92307692,Siap,76.08566906
+5852,24,94,60,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1410,28,91,98,75,Siap,Siap,74.13043478,Siap,84.58381403
+5081,21,84,61,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+696,22,76,84,70,Siap,Cukup Siap,67,Cukup Siap,67
+4418,18,79,69,67,Cukup Siap,Cukup Siap,65.7037037,Tidak Siap,61.85310187
+6414,22,63,94,61,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+2662,24,86,89,69,Siap,Cukup Siap,68.31868132,Siap,77.10387142
+3601,16,66,99,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+932,11,85,79,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2410,25,74,65,65,Cukup Siap,Cukup Siap,65.21276596,Tidak Siap,60.39178204
+6537,24,78,87,71,Siap,Cukup Siap,67,Cukup Siap,67
+5640,25,77,98,70,Siap,Cukup Siap,67,Cukup Siap,67
+3034,20,93,82,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6447,17,90,82,70,Siap,Cukup Siap,67,Cukup Siap,67
+4239,20,90,83,69,Siap,Cukup Siap,67.89219331,Siap,75.8652073
+5951,20,67,93,62,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+2517,7,77,53,62,Tidak Siap,Tidak Siap,60,Tidak Siap,56.59455006
+2107,24,84,74,69,Siap,Cukup Siap,67,Cukup Siap,67
+2905,25,60,67,66,Cukup Siap,Tidak Siap,63.69811321,Tidak Siap,60.18379579
+2276,24,60,85,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+6603,23,76,81,69,Siap,Cukup Siap,67,Cukup Siap,67
+5113,12,62,63,62,Tidak Siap,Tidak Siap,60,Tidak Siap,56.59455006
+196,15,95,88,66,Cukup Siap,Siap,69.15803815,Siap,80.53296716
+1242,17,64,50,62,Tidak Siap,Tidak Siap,60,Tidak Siap,56.88139746
+1323,23,69,58,65,Cukup Siap,Tidak Siap,60.59322034,Tidak Siap,56.90606358
+6183,32,94,55,75,Siap,Cukup Siap,67,Cukup Siap,67
+3532,19,64,86,66,Cukup Siap,Cukup Siap,66.0060241,Tidak Siap,62.7332548
+432,18,65,91,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1864,28,97,88,74,Siap,Siap,73.76923077,Siap,84.11727222
+4483,23,63,73,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+5884,11,68,50,61,Tidak Siap,Tidak Siap,60,Tidak Siap,56.32065868
+3606,15,95,70,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1558,29,80,91,70,Siap,Siap,71,Siap,81.95466922
+3008,26,73,55,67,Cukup Siap,Tidak Siap,63.18181818,Tidak Siap,59.58207717
+84,15,95,93,70,Siap,Siap,69.59459459,Siap,80.23969125
+4537,18,81,65,66,Cukup Siap,Cukup Siap,65.76470588,Tidak Siap,61.81106647
+3063,17,76,100,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4716,34,75,66,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+425,28,88,79,71,Siap,Cukup Siap,68.44360902,Siap,79.96418184
+4349,17,90,83,68,Cukup Siap,Cukup Siap,67.47267356,Siap,75.8652073
+4147,19,89,92,74,Siap,Siap,71,Siap,83.71974792
+763,19,80,82,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2531,14,84,81,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5171,12,74,55,63,Tidak Siap,Tidak Siap,60,Tidak Siap,56.88139746
+604,22,72,64,66,Cukup Siap,Tidak Siap,64.13636364,Tidak Siap,58.85556148
+3832,26,68,62,69,Siap,Tidak Siap,61.27272727,Tidak Siap,57.75622347
+6308,20,68,80,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1079,25,74,92,70,Siap,Cukup Siap,67,Cukup Siap,67
+4567,13,96,69,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4813,15,93,78,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5120,12,80,75,62,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+6058,36,82,63,69,Siap,Cukup Siap,67,Cukup Siap,67
+185,24,63,57,64,Tidak Siap,Tidak Siap,60,Tidak Siap,56.53867562
+5994,25,93,62,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3353,20,99,76,71,Siap,Cukup Siap,67,Cukup Siap,67
+4266,22,89,59,71,Siap,Cukup Siap,67,Cukup Siap,67
+3739,12,79,80,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+4450,17,94,98,68,Cukup Siap,Siap,71.57142857,Siap,83.03024793
+5170,22,63,86,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+486,16,64,79,66,Cukup Siap,Tidak Siap,63.11111111,Tidak Siap,59.51875601
+1768,21,96,53,70,Siap,Cukup Siap,67,Cukup Siap,67
+6490,21,93,78,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6221,20,94,93,71,Siap,Siap,75,Siap,86.23374354
+1611,11,73,79,64,Tidak Siap,Tidak Siap,63.18181818,Tidak Siap,59.58207717
+4252,21,91,66,69,Siap,Cukup Siap,67,Cukup Siap,67
+5729,20,61,89,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+3184,15,91,80,69,Siap,Cukup Siap,67,Cukup Siap,67
+1835,22,82,78,69,Siap,Cukup Siap,67,Cukup Siap,67
+5696,18,90,65,69,Siap,Cukup Siap,66.44,Tidak Siap,62.83667194
+4587,26,61,95,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+228,16,61,86,62,Tidak Siap,Cukup Siap,65.51923077,Tidak Siap,60.81907494
+5868,16,66,95,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3822,20,100,91,72,Siap,Siap,75,Siap,86.23374354
+6256,28,95,67,73,Siap,Cukup Siap,68.33333333,Siap,79.7758216
+3049,27,91,67,71,Siap,Cukup Siap,67.56470588,Siap,76.30229057
+4306,16,66,68,65,Cukup Siap,Tidak Siap,61.78723404,Tidak Siap,59.51875601
+6559,28,72,60,69,Siap,Tidak Siap,64.52941176,Tidak Siap,59.71626679
+4740,23,87,96,73,Siap,Siap,70,Siap,80.5117449
+5007,23,79,77,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4039,16,86,82,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+2087,19,62,91,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+2812,30,84,72,73,Siap,Cukup Siap,67,Cukup Siap,67
+2680,24,71,65,65,Cukup Siap,Tidak Siap,64.11764706,Tidak Siap,58.91330197
+4423,26,62,79,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+2778,20,79,66,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4322,27,86,67,75,Siap,Cukup Siap,67.52173913,Siap,76.30229057
+3135,23,90,50,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3370,20,88,50,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+254,11,81,82,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4102,28,73,71,69,Siap,Cukup Siap,66.61956522,Tidak Siap,63.86702818
+1786,18,91,81,71,Siap,Cukup Siap,67,Cukup Siap,67
+221,9,96,82,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3307,22,97,54,70,Siap,Cukup Siap,67,Cukup Siap,67
+1370,19,97,53,69,Siap,Cukup Siap,67,Cukup Siap,67
+65,28,66,97,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5866,16,72,52,60,Tidak Siap,Tidak Siap,61.4893617,Tidak Siap,59.23430607
+1894,19,64,81,62,Tidak Siap,Cukup Siap,65.79310345,Tidak Siap,63.56621218
+3488,14,85,77,69,Siap,Cukup Siap,67,Cukup Siap,67
+3527,32,100,67,74,Siap,Siap,71.22641509,Siap,82.62495872
+4428,21,77,87,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2879,19,71,94,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1002,20,69,63,64,Tidak Siap,Tidak Siap,62.29850746,Tidak Siap,57.80029326
+2715,7,64,81,62,Tidak Siap,Tidak Siap,60,Tidak Siap,56.76521873
+812,29,84,90,73,Siap,Siap,71,Siap,81.95466922
+1339,21,65,67,63,Tidak Siap,Tidak Siap,63.69811321,Tidak Siap,60.18379579
+2588,15,78,89,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5059,17,68,63,61,Tidak Siap,Tidak Siap,61.09803922,Tidak Siap,58.4864169
+3882,9,97,68,69,Siap,Cukup Siap,67,Cukup Siap,67
+5214,22,61,74,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+5495,12,97,79,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2045,27,75,57,66,Cukup Siap,Tidak Siap,64.9,Tidak Siap,61.10222102
+1253,22,65,81,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+4954,22,83,66,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6554,18,66,90,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+3139,18,88,84,70,Siap,Cukup Siap,67.75146771,Siap,79.59366785
+1414,16,82,75,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+376,25,92,77,70,Siap,Cukup Siap,67,Cukup Siap,67
+543,29,87,93,72,Siap,Siap,72.81818182,Siap,81.95466922
+1022,20,90,70,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2124,20,86,53,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+291,17,92,57,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2815,25,97,78,70,Siap,Cukup Siap,67,Cukup Siap,67
+3939,15,68,72,62,Tidak Siap,Tidak Siap,62.27027027,Tidak Siap,58.62586586
+4747,13,60,95,61,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+5547,23,91,62,70,Siap,Cukup Siap,67,Cukup Siap,67
+177,29,96,55,70,Siap,Cukup Siap,67,Cukup Siap,67
+5760,20,86,94,64,Tidak Siap,Cukup Siap,68.6,Siap,77.10387142
+2167,12,94,78,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6246,23,71,63,66,Cukup Siap,Tidak Siap,63.37037037,Tidak Siap,58.17460982
+4192,28,90,91,98,Siap,Siap,73.57142857,Siap,83.81608589
+501,31,93,96,74,Siap,Siap,75,Siap,85.60818129
+5646,16,72,53,65,Cukup Siap,Tidak Siap,61.4893617,Tidak Siap,59.23430607
+2115,17,77,67,64,Tidak Siap,Tidak Siap,64.67622951,Tidak Siap,60.4366707
+6193,26,77,98,69,Siap,Cukup Siap,67,Cukup Siap,67
+1905,23,99,73,69,Siap,Cukup Siap,67,Cukup Siap,67
+6107,15,78,94,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6460,18,93,75,69,Siap,Cukup Siap,67,Cukup Siap,67
+1057,27,89,65,70,Siap,Cukup Siap,67.46153846,Siap,76.08566906
+5290,29,98,88,75,Siap,Siap,73.76923077,Siap,83.55415375
+2233,25,96,69,71,Siap,Cukup Siap,67,Cukup Siap,67
+5133,23,94,76,72,Siap,Cukup Siap,67,Cukup Siap,67
+4011,12,81,68,62,Tidak Siap,Tidak Siap,64.30769231,Tidak Siap,60.94312241
+5055,13,96,100,71,Siap,Cukup Siap,67.82051282,Siap,74.8440051
+5160,22,74,99,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+168,19,91,59,70,Siap,Cukup Siap,66.41176471,Tidak Siap,64.580964
+3480,18,99,81,72,Siap,Cukup Siap,67,Cukup Siap,67
+5966,25,99,77,97,Siap,Cukup Siap,67,Cukup Siap,67
+5773,15,63,86,65,Cukup Siap,Cukup Siap,65.44050633,Tidak Siap,60.81907494
+736,22,77,72,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3808,24,72,73,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+319,19,89,95,70,Siap,Siap,71,Siap,83.71974792
+4034,15,87,83,68,Cukup Siap,Cukup Siap,67.46021093,Siap,76.23919763
+1533,19,85,71,69,Siap,Cukup Siap,66.33333333,Tidak Siap,64.39721657
+4359,24,75,89,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+245,18,92,54,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3240,20,97,81,72,Siap,Cukup Siap,67,Cukup Siap,67
+3382,21,70,72,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2118,5,89,76,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+506,16,73,52,66,Cukup Siap,Tidak Siap,61.63106796,Tidak Siap,59.51875601
+1535,10,64,96,62,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+5844,24,97,51,73,Siap,Cukup Siap,67,Cukup Siap,67
+216,15,87,52,68,Cukup Siap,Tidak Siap,64.60273973,Tidak Siap,59.45075874
+5692,22,99,51,72,Siap,Cukup Siap,67,Cukup Siap,67
+4240,9,80,60,62,Tidak Siap,Tidak Siap,60,Tidak Siap,56.32065868
+3165,9,83,86,62,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+1893,19,93,84,73,Siap,Cukup Siap,68.74863388,Siap,79.39834602
+1617,15,86,68,69,Siap,Cukup Siap,65.79310345,Tidak Siap,60.83926199
+5406,11,99,60,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2446,22,83,73,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4291,17,90,84,67,Cukup Siap,Cukup Siap,67.80570709,Siap,79.39834602
+6436,12,80,61,65,Cukup Siap,Tidak Siap,60.47457627,Tidak Siap,56.79140311
+3035,23,75,93,69,Siap,Cukup Siap,67,Cukup Siap,67
+333,16,76,56,62,Tidak Siap,Tidak Siap,62.15384615,Tidak Siap,59.51875601
+3044,24,93,62,69,Siap,Cukup Siap,67,Cukup Siap,67
+6598,9,87,64,64,Tidak Siap,Tidak Siap,64.53521127,Tidak Siap,59.25703803
+4377,32,97,73,75,Siap,Siap,75,Siap,85.81960871
+5505,25,88,58,70,Siap,Cukup Siap,67,Cukup Siap,67
+6178,30,91,69,72,Siap,Siap,69.31325301,Siap,83.14791451
+2972,12,90,77,70,Siap,Cukup Siap,67,Cukup Siap,67
+6095,24,76,78,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+746,21,86,56,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1945,18,91,83,68,Cukup Siap,Cukup Siap,67.5904059,Siap,75.8652073
+2251,29,96,89,70,Siap,Siap,74.27272727,Siap,84.34057302
+5341,23,73,57,67,Cukup Siap,Tidak Siap,63.18181818,Tidak Siap,59.58207717
+6043,18,94,70,69,Siap,Cukup Siap,67,Cukup Siap,67
+437,12,73,60,62,Tidak Siap,Tidak Siap,60,Tidak Siap,56.88139746
+347,12,63,69,60,Tidak Siap,Tidak Siap,60,Tidak Siap,56.76521873
+4339,18,72,79,65,Cukup Siap,Cukup Siap,65.77906977,Tidak Siap,61.85310187
+2199,23,66,90,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5743,11,79,98,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3258,27,61,70,64,Tidak Siap,Cukup Siap,65.65384615,Tidak Siap,62.59338103
+2164,29,90,76,71,Siap,Siap,69.57142857,Siap,81.95466922
+2316,25,85,94,71,Siap,Cukup Siap,67,Cukup Siap,67
+4010,20,90,97,68,Cukup Siap,Siap,73.31578947,Siap,84.76823087
+259,25,69,70,65,Cukup Siap,Cukup Siap,65.83333333,Tidak Siap,63.01668829
+5100,26,94,59,71,Siap,Cukup Siap,67,Cukup Siap,67
+1183,11,62,87,61,Tidak Siap,Tidak Siap,64.86111111,Tidak Siap,61.96180254
+3076,25,65,85,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2847,15,95,77,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3954,17,79,84,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4939,12,98,59,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5061,26,84,71,70,Siap,Cukup Siap,67,Cukup Siap,67
+6250,17,81,64,65,Cukup Siap,Cukup Siap,65.13609467,Tidak Siap,60.54896875
+599,22,84,81,69,Siap,Cukup Siap,67,Cukup Siap,67
+45,16,70,98,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4536,21,78,97,69,Siap,Cukup Siap,67,Cukup Siap,67
+6564,20,84,79,69,Siap,Cukup Siap,67,Cukup Siap,67
+3323,22,76,66,67,Cukup Siap,Cukup Siap,65.92307692,Tidak Siap,62.13038698
+5196,26,98,90,72,Siap,Siap,75,Siap,85.81960871
+5048,27,94,63,72,Siap,Cukup Siap,67.88888889,Siap,76.08566906
+323,33,77,85,69,Siap,Siap,69.70676692,Siap,81.39487573
+6262,19,75,90,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3166,18,94,53,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3133,29,63,97,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6317,17,79,88,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1514,20,97,81,71,Siap,Cukup Siap,67,Cukup Siap,67
+828,17,94,92,68,Cukup Siap,Siap,71.57142857,Siap,83.03024793
+6423,21,70,62,66,Cukup Siap,Tidak Siap,62.45945946,Tidak Siap,57.52154727
+1606,21,96,100,73,Siap,Siap,75,Siap,86.43616002
+231,21,67,96,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+576,21,84,90,69,Siap,Cukup Siap,67,Cukup Siap,67
+1662,7,96,91,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2732,23,75,87,69,Siap,Cukup Siap,67,Cukup Siap,67
+3328,13,70,66,63,Tidak Siap,Tidak Siap,62,Tidak Siap,58.25970875
+447,14,83,79,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+3915,19,71,91,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+426,14,83,90,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2641,19,60,60,65,Cukup Siap,Tidak Siap,60,Tidak Siap,56.65094162
+2908,17,87,79,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+410,24,91,52,69,Siap,Cukup Siap,67,Cukup Siap,67
+41,21,84,52,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5049,19,77,55,64,Tidak Siap,Tidak Siap,64.7804878,Tidak Siap,63.74764123
+1212,16,67,90,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4237,18,97,93,75,Siap,Siap,72.64705882,Siap,84.17788274
+1883,16,64,51,66,Cukup Siap,Tidak Siap,60,Tidak Siap,56.88139746
+1882,13,99,58,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5155,20,87,75,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5635,24,74,54,63,Tidak Siap,Tidak Siap,63.88888889,Tidak Siap,60.39178204
+6269,23,99,59,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5719,9,64,68,57,Tidak Siap,Tidak Siap,60,Tidak Siap,56.84242462
+1221,22,70,90,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+19,12,75,58,66,Cukup Siap,Tidak Siap,60,Tidak Siap,56.78441548
+1471,16,81,79,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2034,26,91,57,72,Siap,Cukup Siap,67,Cukup Siap,67
+5451,21,80,52,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3422,23,68,60,64,Tidak Siap,Tidak Siap,60,Tidak Siap,56.42853881
+626,14,64,90,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+1374,29,95,91,73,Siap,Siap,75,Siap,85.17726762
+6177,13,96,70,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+199,13,87,72,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3365,32,80,77,71,Siap,Cukup Siap,67,Cukup Siap,67
+1743,27,78,77,69,Siap,Cukup Siap,67,Cukup Siap,67
+5487,23,74,76,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+51,18,68,72,64,Tidak Siap,Tidak Siap,64.94117647,Tidak Siap,61.85310187
+3203,28,72,92,68,Cukup Siap,Cukup Siap,68.41176471,Siap,79.7758216
+2666,25,84,64,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1074,26,93,89,72,Siap,Siap,74.2,Siap,85.35674534
+5413,25,79,54,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5848,14,80,56,65,Cukup Siap,Tidak Siap,61.47368421,Tidak Siap,57.80029326
+2868,23,96,81,71,Siap,Cukup Siap,67,Cukup Siap,67
+1108,16,98,60,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+101,17,65,66,65,Cukup Siap,Tidak Siap,61.6969697,Tidak Siap,59.51875601
+3544,28,76,75,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5598,21,65,91,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5489,18,98,57,69,Siap,Cukup Siap,67,Cukup Siap,67
+6601,20,83,51,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5065,19,93,68,72,Siap,Cukup Siap,67,Cukup Siap,67
+1618,17,91,66,69,Siap,Cukup Siap,66.70588235,Tidak Siap,64.20330081
+620,15,71,50,62,Tidak Siap,Tidak Siap,61.22807018,Tidak Siap,58.38159615
+2398,21,89,65,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2057,25,87,51,70,Siap,Cukup Siap,67,Cukup Siap,67
+5821,22,98,58,70,Siap,Cukup Siap,67,Cukup Siap,67
+2770,19,70,63,64,Tidak Siap,Tidak Siap,62.65865385,Tidak Siap,57.91551724
+1971,2,96,77,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1321,23,94,91,71,Siap,Siap,75,Siap,86.27079764
+2020,20,92,80,71,Siap,Cukup Siap,67,Cukup Siap,67
+5111,35,86,59,70,Siap,Cukup Siap,67,Cukup Siap,67
+672,18,91,71,70,Siap,Cukup Siap,66.56790123,Tidak Siap,64.42907498
+5597,18,71,81,66,Cukup Siap,Cukup Siap,65.7037037,Tidak Siap,61.85310187
+4900,18,81,64,65,Cukup Siap,Cukup Siap,65.7195122,Tidak Siap,61.85310187
+2407,25,74,94,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5277,12,71,78,64,Tidak Siap,Tidak Siap,61.84210526,Tidak Siap,58.17460982
+2697,12,82,98,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+705,24,95,73,69,Siap,Cukup Siap,67,Cukup Siap,67
+4374,26,90,98,69,Siap,Siap,73.26086957,Siap,84.67992134
+3740,16,85,85,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1352,23,94,55,70,Siap,Cukup Siap,67,Cukup Siap,67
+2991,24,90,99,72,Siap,Siap,73.31578947,Siap,84.76823087
+2415,22,64,66,64,Tidak Siap,Tidak Siap,63.11111111,Tidak Siap,59.51875601
+3806,20,92,67,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2271,17,62,54,62,Tidak Siap,Tidak Siap,60,Tidak Siap,56.88139746
+1879,15,78,85,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4446,15,97,90,71,Siap,Siap,69.59459459,Siap,80.23969125
+527,20,93,83,68,Cukup Siap,Cukup Siap,68.30434783,Siap,75.8652073
+3433,19,92,68,69,Siap,Cukup Siap,67,Cukup Siap,67
+2462,23,85,66,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3824,16,85,86,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+565,18,73,88,66,Cukup Siap,Cukup Siap,66.52136752,Tidak Siap,63.14590518
+586,17,73,90,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3078,21,68,79,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1097,8,67,58,61,Tidak Siap,Tidak Siap,60,Tidak Siap,56.32065868
+1176,10,85,64,67,Cukup Siap,Tidak Siap,62.19607843,Tidak Siap,58.59685659
+5763,12,67,58,59,Tidak Siap,Tidak Siap,60,Tidak Siap,56.32065868
+5679,17,68,87,64,Tidak Siap,Cukup Siap,65.86136784,Tidak Siap,61.96180254
+1149,15,84,75,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1188,23,62,93,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+730,21,96,63,70,Siap,Cukup Siap,67,Cukup Siap,67
+5621,9,96,63,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4689,17,98,68,70,Siap,Cukup Siap,67,Cukup Siap,67
+3295,14,79,74,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+3131,20,61,52,60,Tidak Siap,Tidak Siap,60,Tidak Siap,56.53867562
+408,21,65,88,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6487,12,97,96,71,Siap,Cukup Siap,67,Cukup Siap,67
+325,13,94,91,68,Cukup Siap,Cukup Siap,67.87128713,Siap,74.92473851
+3698,26,84,76,71,Siap,Cukup Siap,67,Cukup Siap,67
+3964,16,81,57,66,Cukup Siap,Tidak Siap,63.11111111,Tidak Siap,59.51875601
+2252,11,79,71,63,Tidak Siap,Cukup Siap,66.28571429,Tidak Siap,64.61885466
+290,19,60,72,65,Cukup Siap,Cukup Siap,65.93939394,Tidak Siap,63.74764123
+5678,22,92,65,71,Siap,Cukup Siap,67,Cukup Siap,67
+1859,22,61,76,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1803,11,96,66,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3655,22,64,65,65,Cukup Siap,Tidak Siap,62.54545455,Tidak Siap,58.91330197
+2338,20,67,59,65,Cukup Siap,Tidak Siap,60,Tidak Siap,56.53867562
+1487,9,75,61,63,Tidak Siap,Tidak Siap,60.45901639,Tidak Siap,57.31954781
+3127,28,66,73,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1446,17,96,61,69,Siap,Cukup Siap,67,Cukup Siap,67
+5664,17,69,54,63,Tidak Siap,Tidak Siap,60.56,Tidak Siap,57.62592328
+6059,24,98,53,69,Siap,Cukup Siap,67,Cukup Siap,67
+2705,26,73,75,70,Siap,Cukup Siap,67,Cukup Siap,67
+864,16,91,63,69,Siap,Cukup Siap,66.64285714,Tidak Siap,64.20330081
+4351,20,83,66,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5798,23,72,66,66,Cukup Siap,Tidak Siap,64.76595745,Tidak Siap,59.51875601
+1039,26,93,88,72,Siap,Siap,73.42857143,Siap,84.71454653
+3393,20,89,71,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4290,23,89,88,71,Siap,Siap,70.93442623,Siap,83.71974792
+3758,22,65,88,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+4862,16,74,87,63,Tidak Siap,Cukup Siap,66.42962963,Tidak Siap,61.96180254
+371,23,87,56,71,Siap,Cukup Siap,67,Cukup Siap,67
+1042,26,88,67,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1608,22,76,82,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4217,17,96,60,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4490,22,90,72,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+994,14,81,58,66,Cukup Siap,Tidak Siap,61.47368421,Tidak Siap,57.80029326
+2471,34,74,76,71,Siap,Cukup Siap,67,Cukup Siap,67
+1672,18,83,80,70,Siap,Cukup Siap,67,Cukup Siap,67
+2406,12,76,51,60,Tidak Siap,Tidak Siap,60,Tidak Siap,56.68878502
+5137,24,71,96,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4480,13,89,59,66,Cukup Siap,Cukup Siap,65.15789474,Tidak Siap,61.56258452
+3362,9,89,91,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1902,27,73,91,68,Cukup Siap,Cukup Siap,67.71641791,Siap,76.08566906
+3355,19,67,61,63,Tidak Siap,Tidak Siap,60.48695652,Tidak Siap,57.11551125
+2997,13,93,96,68,Cukup Siap,Cukup Siap,67.82051282,Siap,74.8440051
+4783,14,94,76,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+4215,23,78,80,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5647,29,76,93,70,Siap,Siap,69.4,Siap,81.95466922
+1615,39,95,54,77,Siap,Cukup Siap,67,Cukup Siap,67
+4100,11,92,82,70,Siap,Cukup Siap,67,Cukup Siap,67
+5973,7,94,57,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1467,22,82,68,70,Siap,Cukup Siap,67,Cukup Siap,67
+2344,7,75,76,63,Tidak Siap,Tidak Siap,64.62264151,Tidak Siap,61.34676772
+742,16,81,66,69,Siap,Tidak Siap,64.94117647,Tidak Siap,59.51875601
+3491,19,69,55,63,Tidak Siap,Tidak Siap,60.58823529,Tidak Siap,57.22452351
+4733,23,82,86,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1511,19,75,83,68,Cukup Siap,Cukup Siap,66.36608123,Tidak Siap,63.18807308
+5617,18,84,94,71,Siap,Cukup Siap,67,Cukup Siap,67
+2431,14,62,63,62,Tidak Siap,Tidak Siap,61.03703704,Tidak Siap,57.80029326
+3612,19,70,66,64,Tidak Siap,Tidak Siap,63.46634615,Tidak Siap,59.51875601
+2548,26,61,91,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+122,28,89,79,71,Siap,Cukup Siap,68.52380952,Siap,79.7758216
+3575,22,78,96,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5989,18,61,91,80,Siap,Cukup Siap,67,Cukup Siap,67
+3938,18,96,65,71,Siap,Cukup Siap,67,Cukup Siap,67
+4251,21,87,82,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1419,23,81,94,70,Siap,Cukup Siap,67,Cukup Siap,67
+6446,15,77,65,65,Cukup Siap,Tidak Siap,63.77391304,Tidak Siap,58.91330197
+4909,15,64,78,63,Tidak Siap,Tidak Siap,62.27027027,Tidak Siap,58.62586586
+4273,14,86,90,63,Tidak Siap,Cukup Siap,68.05263158,Siap,77.10387142
+4087,20,75,76,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4506,24,80,66,69,Siap,Cukup Siap,67,Cukup Siap,67
+1897,30,64,86,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4815,19,97,60,72,Siap,Cukup Siap,67,Cukup Siap,67
+439,20,70,70,65,Cukup Siap,Cukup Siap,66,Tidak Siap,63.01668829
+4456,13,98,81,69,Siap,Cukup Siap,67,Cukup Siap,67
+2018,24,84,93,70,Siap,Cukup Siap,67,Cukup Siap,67
+3742,22,71,63,66,Cukup Siap,Tidak Siap,63.37037037,Tidak Siap,58.17460982
+5711,14,89,59,67,Cukup Siap,Cukup Siap,65.47826087,Tidak Siap,61.56258452
+2119,19,71,57,65,Cukup Siap,Tidak Siap,61.45833333,Tidak Siap,58.17460982
+1345,11,84,76,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2550,10,85,53,60,Tidak Siap,Tidak Siap,60,Tidak Siap,56.78441548
+4620,17,83,89,69,Siap,Cukup Siap,67,Cukup Siap,67
+1765,15,77,95,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1215,27,91,82,69,Siap,Cukup Siap,68.04347826,Siap,76.08566906
+6222,19,87,75,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3337,19,90,85,72,Siap,Cukup Siap,68.51578947,Siap,81.39487573
+2226,29,97,86,74,Siap,Siap,73.11764706,Siap,82.22455178
+5075,21,83,61,71,Siap,Cukup Siap,67,Cukup Siap,67
+2077,27,74,74,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3026,21,97,99,71,Siap,Siap,75,Siap,86.43616002
+2628,17,76,71,67,Cukup Siap,Cukup Siap,65.04145078,Tidak Siap,62.13038698
+1575,20,83,68,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4522,23,100,69,72,Siap,Cukup Siap,67,Cukup Siap,67
+5595,10,75,90,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2229,26,67,71,67,Cukup Siap,Cukup Siap,66.14634146,Tidak Siap,64.42907498
+2272,16,95,86,69,Siap,Siap,69.30769231,Siap,82.12049387
+3303,14,97,72,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+279,18,92,70,69,Siap,Cukup Siap,67,Cukup Siap,67
+2653,26,88,81,71,Siap,Cukup Siap,67,Cukup Siap,67
+6489,28,61,80,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4350,8,87,97,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2317,16,82,69,68,Cukup Siap,Cukup Siap,65.75,Tidak Siap,61.56258452
+3722,10,71,53,62,Tidak Siap,Tidak Siap,60,Tidak Siap,56.65094162
+5690,20,67,53,65,Cukup Siap,Tidak Siap,60,Tidak Siap,56.53867562
+3929,21,99,51,72,Siap,Cukup Siap,67,Cukup Siap,67
+1115,22,79,98,69,Siap,Cukup Siap,67,Cukup Siap,67
+6224,23,81,91,70,Siap,Cukup Siap,67,Cukup Siap,67
+2575,13,67,90,61,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+2418,22,91,76,69,Siap,Cukup Siap,67,Cukup Siap,67
+5020,20,65,71,63,Tidak Siap,Cukup Siap,66.28571429,Tidak Siap,64.61885466
+5388,12,92,89,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4269,26,92,98,72,Siap,Siap,75,Siap,85.81960871
+4230,11,89,69,64,Tidak Siap,Cukup Siap,65.6,Tidak Siap,61.56258452
+6003,17,85,66,68,Cukup Siap,Cukup Siap,65.40909091,Tidak Siap,60.54896875
+6129,11,77,92,61,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+3829,23,73,60,67,Cukup Siap,Tidak Siap,63.18181818,Tidak Siap,59.58207717
+6602,25,69,76,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+577,25,89,81,71,Siap,Cukup Siap,67,Cukup Siap,67
+5152,23,62,67,65,Cukup Siap,Tidak Siap,63.69811321,Tidak Siap,60.18379579
+5164,25,92,93,74,Siap,Siap,75,Siap,86.02817638
+787,23,92,54,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1721,18,61,71,64,Tidak Siap,Tidak Siap,64.13114754,Tidak Siap,61.85310187
+1656,21,69,66,64,Tidak Siap,Tidak Siap,63.71875,Tidak Siap,59.51875601
+4697,28,99,100,76,Siap,Siap,75,Siap,85.39402623
+3113,13,74,61,65,Cukup Siap,Tidak Siap,61.53658537,Tidak Siap,57.76097764
+4184,17,84,85,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1261,20,66,83,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+4778,13,82,73,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3662,22,86,85,68,Cukup Siap,Cukup Siap,68.16814159,Siap,78.44026956
+2333,18,96,56,69,Siap,Cukup Siap,67,Cukup Siap,67
+3545,22,67,58,67,Cukup Siap,Tidak Siap,60,Tidak Siap,56.32065868
+3893,9,77,80,61,Tidak Siap,Cukup Siap,66.08695652,Tidak Siap,64.17709917
+321,24,72,78,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3916,19,80,63,65,Cukup Siap,Cukup Siap,66.23913043,Tidak Siap,63.74764123
+473,28,85,98,72,Siap,Siap,69.66666667,Siap,79.7758216
+3733,21,99,59,69,Siap,Cukup Siap,67,Cukup Siap,67
+5033,23,88,70,70,Siap,Cukup Siap,67,Cukup Siap,67
+4076,18,69,54,65,Cukup Siap,Tidak Siap,60.57377049,Tidak Siap,57.41049081
+4059,19,72,58,62,Tidak Siap,Tidak Siap,61.97183099,Tidak Siap,58.85556148
+1831,21,89,80,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4081,16,87,53,70,Siap,Tidak Siap,64.78481013,Tidak Siap,59.93158987
+2328,24,60,68,64,Tidak Siap,Tidak Siap,64.30769231,Tidak Siap,60.94312241
+4194,6,69,94,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+5908,30,80,80,72,Siap,Cukup Siap,67,Cukup Siap,67
+420,32,68,97,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4589,14,89,96,66,Cukup Siap,Cukup Siap,68.39130435,Siap,79.14216101
+553,22,97,54,72,Siap,Cukup Siap,67,Cukup Siap,67
+5537,18,61,96,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+1916,15,96,59,70,Siap,Cukup Siap,67,Cukup Siap,67
+2706,21,88,75,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5946,16,83,60,66,Cukup Siap,Tidak Siap,63.11111111,Tidak Siap,59.51875601
+1695,32,84,64,71,Siap,Cukup Siap,67,Cukup Siap,67
+3691,25,85,58,70,Siap,Cukup Siap,67,Cukup Siap,67
+1195,23,92,52,71,Siap,Cukup Siap,67,Cukup Siap,67
+2191,23,100,93,73,Siap,Siap,75,Siap,86.43616002
+1163,10,85,64,64,Tidak Siap,Tidak Siap,62.19607843,Tidak Siap,58.59685659
+6451,26,74,96,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+181,15,76,53,65,Cukup Siap,Tidak Siap,61.58490566,Tidak Siap,58.62586586
+3082,8,100,71,70,Siap,Cukup Siap,67,Cukup Siap,67
+794,14,88,67,66,Cukup Siap,Cukup Siap,65.94736842,Tidak Siap,60.34034499
+4074,17,72,61,64,Tidak Siap,Tidak Siap,62.06451613,Tidak Siap,59.23430607
+6475,24,62,95,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+1144,19,77,97,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2895,44,68,75,71,Siap,Cukup Siap,67,Cukup Siap,67
+4072,11,100,54,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4760,12,71,100,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+530,24,81,61,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+710,21,83,75,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3958,27,63,92,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4512,16,62,92,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+5548,17,77,77,66,Cukup Siap,Cukup Siap,66.34883721,Tidak Siap,63.81437247
+3463,26,90,53,71,Siap,Cukup Siap,67,Cukup Siap,67
+1817,16,67,95,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+907,24,92,71,71,Siap,Cukup Siap,67,Cukup Siap,67
+3100,16,98,52,69,Siap,Cukup Siap,67,Cukup Siap,67
+5958,17,67,84,66,Cukup Siap,Tidak Siap,64.69461078,Tidak Siap,60.17649881
+4568,29,74,68,69,Siap,Cukup Siap,66.125,Tidak Siap,60.17410303
+1954,16,96,97,72,Siap,Siap,70.55555556,Siap,81.75932439
+3379,16,61,54,60,Tidak Siap,Tidak Siap,60,Tidak Siap,56.88139746
+2699,28,86,85,72,Siap,Siap,70.05432596,Siap,80.30924372
+926,17,92,90,68,Cukup Siap,Siap,71.57142857,Siap,83.03024793
+3346,18,85,89,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4928,12,96,88,70,Siap,Cukup Siap,67,Cukup Siap,67
+15,17,68,70,64,Tidak Siap,Tidak Siap,62.89655172,Tidak Siap,60.54896875
+5963,12,74,54,63,Tidak Siap,Tidak Siap,60,Tidak Siap,56.88139746
+315,20,80,81,69,Siap,Cukup Siap,67,Cukup Siap,67
+2132,24,95,78,73,Siap,Cukup Siap,67,Cukup Siap,67
+4678,25,97,77,73,Siap,Cukup Siap,67,Cukup Siap,67
+2031,14,78,76,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3248,21,79,73,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+4981,25,70,79,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1199,28,92,69,71,Siap,Cukup Siap,68.52380952,Siap,79.7758216
+1330,29,91,54,71,Siap,Cukup Siap,67,Cukup Siap,67
+5570,20,71,72,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5479,27,78,85,72,Siap,Cukup Siap,67.9924812,Siap,77.45952053
+5234,22,78,92,70,Siap,Cukup Siap,67,Cukup Siap,67
+4162,18,72,71,66,Cukup Siap,Cukup Siap,65.01886792,Tidak Siap,61.85310187
+2264,24,75,51,67,Cukup Siap,Tidak Siap,64.62264151,Tidak Siap,61.34676772
+3172,12,95,82,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1862,25,62,71,65,Cukup Siap,Cukup Siap,66.25531915,Tidak Siap,64.580964
+4945,26,90,65,72,Siap,Cukup Siap,67,Cukup Siap,67
+4872,13,87,54,63,Tidak Siap,Tidak Siap,63.63461538,Tidak Siap,59.15306797
+1354,17,71,78,64,Tidak Siap,Cukup Siap,65.09090909,Tidak Siap,60.54896875
+2600,9,86,86,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6428,28,61,92,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6599,30,94,52,70,Siap,Cukup Siap,67,Cukup Siap,67
+1623,16,73,71,66,Cukup Siap,Tidak Siap,64.43902439,Tidak Siap,59.58207717
+1032,22,83,60,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5174,23,76,66,67,Cukup Siap,Cukup Siap,65.92307692,Tidak Siap,62.13038698
+3429,27,72,53,68,Cukup Siap,Tidak Siap,63.61290323,Tidak Siap,59.23430607
+1158,26,79,66,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5970,26,98,97,72,Siap,Siap,75,Siap,85.81960871
+1010,28,87,70,71,Siap,Cukup Siap,67.93203883,Siap,79.7758216
+3693,26,68,63,66,Cukup Siap,Tidak Siap,61.75,Tidak Siap,58.17437065
+3536,24,60,92,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+691,27,79,65,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+533,13,93,53,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4012,14,76,85,66,Cukup Siap,Cukup Siap,66.22483221,Tidak Siap,61.35841046
+3689,19,91,57,69,Siap,Cukup Siap,66.41176471,Tidak Siap,64.580964
+652,18,99,54,70,Siap,Cukup Siap,67,Cukup Siap,67
+33,14,60,50,61,Tidak Siap,Tidak Siap,60,Tidak Siap,56.59455006
+1426,32,84,96,72,Siap,Siap,75,Siap,85.81960871
+44,11,98,82,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5218,17,69,96,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6204,13,79,70,66,Cukup Siap,Cukup Siap,65.87096774,Tidak Siap,63.01668829
+964,19,63,56,64,Tidak Siap,Tidak Siap,60,Tidak Siap,56.65094162
+5313,21,80,79,69,Siap,Cukup Siap,67,Cukup Siap,67
+6589,22,90,99,70,Siap,Siap,73.31578947,Siap,84.76823087
+3787,15,84,92,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4773,20,64,81,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+5552,19,64,57,62,Tidak Siap,Tidak Siap,60,Tidak Siap,56.65094162
+3815,9,61,53,58,Tidak Siap,Tidak Siap,60,Tidak Siap,56.32065868
+4906,17,99,62,70,Siap,Cukup Siap,67,Cukup Siap,67
+3204,14,95,51,70,Siap,Cukup Siap,67,Cukup Siap,67
+2022,28,69,99,67,Cukup Siap,Cukup Siap,67.86956522,Siap,75.979372
+3269,24,72,75,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+63,13,78,96,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1044,19,72,76,66,Cukup Siap,Cukup Siap,66.26056338,Tidak Siap,63.56621218
+2347,15,79,79,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2759,24,94,80,70,Siap,Cukup Siap,67,Cukup Siap,67
+227,14,64,85,62,Tidak Siap,Tidak Siap,64.68072289,Tidak Siap,59.76393341
+3837,22,63,53,66,Cukup Siap,Tidak Siap,60,Tidak Siap,56.32065868
+2687,11,71,55,87,Siap,Tidak Siap,60,Tidak Siap,56.65094162
+3817,19,83,69,69,Siap,Cukup Siap,66.20454545,Tidak Siap,63.56621218
+969,11,87,57,62,Tidak Siap,Tidak Siap,62.625,Tidak Siap,59.15306797
+4303,24,93,88,71,Siap,Siap,73.42857143,Siap,84.71454653
+1963,24,93,96,74,Siap,Siap,75,Siap,86.23374354
+1433,17,68,71,65,Cukup Siap,Tidak Siap,63.36,Tidak Siap,60.54896875
+2707,20,93,50,71,Siap,Cukup Siap,67,Cukup Siap,67
+1483,18,68,83,65,Cukup Siap,Cukup Siap,65.05227656,Tidak Siap,61.4424058
+5132,22,65,81,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5862,18,79,86,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6578,22,76,65,64,Tidak Siap,Cukup Siap,65.93670886,Tidak Siap,62.37866036
+2678,21,80,55,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1703,27,94,86,71,Siap,Siap,72.43065693,Siap,82.76939128
+3542,25,63,63,65,Cukup Siap,Tidak Siap,61.55555556,Tidak Siap,57.91551724
+3504,17,73,62,64,Tidak Siap,Tidak Siap,62.59848485,Tidak Siap,59.58207717
+3961,31,94,92,72,Siap,Siap,75,Siap,85.60818129
+1512,16,66,52,59,Tidak Siap,Tidak Siap,60,Tidak Siap,56.88139746
+4257,29,68,70,64,Tidak Siap,Cukup Siap,65.75,Tidak Siap,61.60184335
+3692,27,62,53,64,Tidak Siap,Tidak Siap,61.16666667,Tidak Siap,57.76097764
+4531,26,69,95,93,Siap,Cukup Siap,67,Cukup Siap,67
+2883,23,65,74,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2465,25,82,72,70,Siap,Cukup Siap,67,Cukup Siap,67
+1297,18,72,95,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4140,24,68,95,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1992,27,70,99,68,Cukup Siap,Cukup Siap,67.92307692,Siap,76.08566906
+5900,20,91,91,72,Siap,Siap,74.2,Siap,85.64806939
+4655,33,86,69,70,Siap,Cukup Siap,68,Siap,77.10387142
+2949,10,76,68,63,Tidak Siap,Tidak Siap,62.94736842,Tidak Siap,60.94312241
+641,30,88,91,73,Siap,Siap,73.55639098,Siap,83.38118557
+6013,27,92,99,74,Siap,Siap,75,Siap,85.60818129
+4722,20,64,95,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+297,22,63,83,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+303,24,60,62,63,Tidak Siap,Tidak Siap,61,Tidak Siap,57.34257161
+4235,13,70,78,61,Tidak Siap,Tidak Siap,62.2,Tidak Siap,57.52154727
+2906,18,78,85,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2754,20,61,80,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3773,15,69,79,63,Tidak Siap,Tidak Siap,62.99236641,Tidak Siap,58.62586586
+3317,14,100,76,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+655,20,61,70,62,Tidak Siap,Cukup Siap,65.6,Tidak Siap,63.01668829
+5733,19,74,76,68,Cukup Siap,Cukup Siap,66.23913043,Tidak Siap,63.30090543
+3705,22,67,71,64,Tidak Siap,Cukup Siap,66.28571429,Tidak Siap,64.61885466
+6064,21,75,91,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+240,15,87,54,65,Cukup Siap,Tidak Siap,64.60273973,Tidak Siap,59.45075874
+783,24,63,59,62,Tidak Siap,Tidak Siap,60,Tidak Siap,56.53867562
+1018,18,68,82,66,Cukup Siap,Tidak Siap,64.76595745,Tidak Siap,61.67017751
+4092,19,69,96,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+977,5,92,52,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+1805,10,97,72,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3792,22,82,66,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6118,23,97,60,72,Siap,Cukup Siap,67,Cukup Siap,67
+257,16,64,65,65,Cukup Siap,Tidak Siap,61.4893617,Tidak Siap,59.23430607
+893,27,64,58,66,Cukup Siap,Tidak Siap,61.16666667,Tidak Siap,57.76097764
+4561,30,94,88,72,Siap,Siap,73.76923077,Siap,84.11727222
+6088,22,70,91,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5803,31,93,80,74,Siap,Siap,73.66666667,Siap,84.80556481
+3658,21,92,62,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6281,21,95,78,69,Siap,Cukup Siap,67,Cukup Siap,67
+4229,20,85,81,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5528,19,97,78,70,Siap,Cukup Siap,67,Cukup Siap,67
+4434,17,97,73,69,Siap,Cukup Siap,67,Cukup Siap,67
+1620,21,95,66,73,Siap,Cukup Siap,67,Cukup Siap,67
+1886,15,85,89,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5202,21,97,78,69,Siap,Cukup Siap,67,Cukup Siap,67
+1550,19,98,96,68,Cukup Siap,Siap,73.78787879,Siap,85.26576402
+5303,23,67,98,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+1412,23,65,58,63,Tidak Siap,Tidak Siap,60,Tidak Siap,56.42853881
+2215,22,68,53,65,Cukup Siap,Tidak Siap,60,Tidak Siap,56.32065868
+2114,24,92,85,73,Siap,Siap,70.6,Siap,81.39487573
+3699,19,82,71,67,Cukup Siap,Cukup Siap,66.41176471,Tidak Siap,64.580964
+6144,24,91,62,70,Siap,Cukup Siap,67,Cukup Siap,67
+1371,30,66,61,66,Cukup Siap,Cukup Siap,65.09090909,Tidak Siap,61.72187798
+1420,23,65,94,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5610,24,63,78,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+1092,24,85,95,70,Siap,Cukup Siap,67,Cukup Siap,67
+4595,21,96,59,70,Siap,Cukup Siap,67,Cukup Siap,67
+124,24,73,64,68,Cukup Siap,Tidak Siap,64.5862069,Tidak Siap,59.58207717
+2927,21,78,60,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5527,20,89,85,70,Siap,Cukup Siap,68.97260274,Siap,81.39487573
+3921,21,87,90,71,Siap,Siap,70,Siap,80.5117449
+2155,16,76,66,64,Tidak Siap,Tidak Siap,63.92,Tidak Siap,59.51875601
+2447,19,96,82,71,Siap,Cukup Siap,67,Cukup Siap,67
+2795,15,100,74,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+598,17,93,95,69,Siap,Siap,71.57142857,Siap,83.03024793
+75,25,70,52,66,Cukup Siap,Tidak Siap,61.34615385,Tidak Siap,57.73029375
+5937,11,75,77,64,Tidak Siap,Tidak Siap,64.62264151,Tidak Siap,61.34676772
+5400,13,70,87,62,Tidak Siap,Cukup Siap,65.99126638,Tidak Siap,61.96180254
+1870,13,87,96,67,Cukup Siap,Cukup Siap,67.92307692,Siap,76.67585974
+5066,20,61,68,65,Cukup Siap,Tidak Siap,64.30769231,Tidak Siap,60.94312241
+4424,15,60,66,62,Tidak Siap,Tidak Siap,61.4,Tidak Siap,59.07187729
+149,22,95,69,72,Siap,Cukup Siap,67,Cukup Siap,67
+453,23,95,86,72,Siap,Siap,71.61538462,Siap,82.76939128
+6373,28,76,67,66,Cukup Siap,Cukup Siap,66.3,Tidak Siap,61.72187798
+3256,15,74,79,65,Cukup Siap,Cukup Siap,65.13333333,Tidak Siap,60.39178204
+5483,20,95,65,70,Siap,Cukup Siap,67,Cukup Siap,67
+808,28,87,57,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1335,18,99,67,72,Siap,Cukup Siap,67,Cukup Siap,67
+3439,22,62,51,63,Tidak Siap,Tidak Siap,60,Tidak Siap,56.32065868
+1119,26,66,91,69,Siap,Cukup Siap,67,Cukup Siap,67
+810,19,98,90,70,Siap,Siap,73.78787879,Siap,85.26576402
+1129,22,76,87,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+834,20,96,71,72,Siap,Cukup Siap,67,Cukup Siap,67
+2882,16,83,61,64,Tidak Siap,Tidak Siap,63.61290323,Tidak Siap,59.51875601
+5064,24,77,82,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6314,27,97,69,70,Siap,Cukup Siap,67.84210526,Siap,76.08566906
+1507,26,87,82,71,Siap,Cukup Siap,67,Cukup Siap,67
+1225,19,94,65,69,Siap,Cukup Siap,67,Cukup Siap,67
+1362,21,80,78,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1940,22,88,60,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4984,23,78,60,70,Siap,Cukup Siap,67,Cukup Siap,67
+3487,24,77,92,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3786,22,62,70,65,Cukup Siap,Cukup Siap,65.6,Tidak Siap,63.01668829
+4609,15,62,64,62,Tidak Siap,Tidak Siap,61.28,Tidak Siap,58.46635854
+2157,18,95,85,73,Siap,Cukup Siap,68.97260274,Siap,81.39487573
+1027,21,71,55,63,Tidak Siap,Tidak Siap,61.84210526,Tidak Siap,58.17460982
+2689,24,93,51,72,Siap,Cukup Siap,67,Cukup Siap,67
+6324,17,81,53,64,Tidak Siap,Tidak Siap,64,Tidak Siap,60.54896875
+349,19,84,90,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1747,23,86,91,67,Cukup Siap,Cukup Siap,68.6,Siap,77.10387142
+662,20,62,92,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+172,20,86,60,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+1263,14,69,93,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+4253,13,100,54,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+422,19,94,51,69,Siap,Cukup Siap,67,Cukup Siap,67
+6441,19,81,96,69,Siap,Cukup Siap,67,Cukup Siap,67
+5676,21,99,54,70,Siap,Cukup Siap,67,Cukup Siap,67
+881,17,81,78,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4163,9,86,80,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5813,15,92,67,69,Siap,Cukup Siap,67,Cukup Siap,67
+4674,25,74,80,71,Siap,Cukup Siap,67,Cukup Siap,67
+4606,18,88,87,68,Cukup Siap,Cukup Siap,68.49377593,Siap,82.40095693
+4078,18,82,52,64,Tidak Siap,Tidak Siap,64.94117647,Tidak Siap,61.85310187
+102,18,79,79,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5242,25,66,70,66,Cukup Siap,Cukup Siap,65.6,Tidak Siap,63.01668829
+1860,19,88,59,67,Cukup Siap,Cukup Siap,66.08695652,Tidak Siap,62.79302059
+3316,20,98,73,70,Siap,Cukup Siap,67,Cukup Siap,67
+3116,19,95,91,72,Siap,Siap,73.78787879,Siap,85.26576402
+4198,2,98,64,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6570,19,80,100,70,Siap,Cukup Siap,67,Cukup Siap,67
+4526,12,76,71,61,Tidak Siap,Tidak Siap,64.51612903,Tidak Siap,62.56379782
+5380,16,83,73,67,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+135,29,61,52,67,Cukup Siap,Tidak Siap,63.5,Tidak Siap,60.17410303
+1593,25,96,55,71,Siap,Cukup Siap,67,Cukup Siap,67
+3319,34,84,95,73,Siap,Siap,75,Siap,85.95898008
+5930,14,66,96,61,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+4387,11,97,60,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3855,19,65,55,64,Tidak Siap,Tidak Siap,60,Tidak Siap,56.65094162
+3252,24,77,78,69,Siap,Cukup Siap,67,Cukup Siap,67
+1801,20,72,90,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4856,25,73,73,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3891,23,100,65,70,Siap,Cukup Siap,67,Cukup Siap,67
+807,17,98,70,70,Siap,Cukup Siap,67,Cukup Siap,67
+462,16,61,91,63,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+879,27,72,53,70,Siap,Tidak Siap,63.61290323,Tidak Siap,59.23430607
+6114,19,61,84,66,Cukup Siap,Cukup Siap,65.94808743,Tidak Siap,62.91516072
+3475,12,65,75,62,Tidak Siap,Tidak Siap,60,Tidak Siap,56.32065868
+4956,19,82,58,68,Cukup Siap,Cukup Siap,65.93939394,Tidak Siap,63.74764123
+3396,23,95,94,73,Siap,Siap,75,Siap,86.43616002
+5683,20,97,81,71,Siap,Cukup Siap,67,Cukup Siap,67
+799,20,93,51,69,Siap,Cukup Siap,67,Cukup Siap,67
+354,20,81,55,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+4420,28,71,57,69,Siap,Tidak Siap,64.33333333,Tidak Siap,59.23453671
+1073,12,79,69,65,Cukup Siap,Tidak Siap,64.94117647,Tidak Siap,61.85310187
+4680,19,76,66,65,Cukup Siap,Tidak Siap,64.76388889,Tidak Siap,62.13038698
+144,22,82,61,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+380,15,70,57,63,Tidak Siap,Tidak Siap,60.92715232,Tidak Siap,57.90716293
+2098,11,85,92,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+5216,22,75,77,66,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+121,15,86,57,65,Cukup Siap,Tidak Siap,63.66666667,Tidak Siap,59.07187729
+3153,18,79,70,68,Cukup Siap,Cukup Siap,66.01408451,Tidak Siap,62.87735036
+418,27,62,63,67,Cukup Siap,Tidak Siap,63.11111111,Tidak Siap,58.4864169
+5027,17,98,72,71,Siap,Cukup Siap,67,Cukup Siap,67
+5190,16,66,97,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+3708,23,90,95,69,Siap,Siap,73.31578947,Siap,84.76823087
+1961,22,88,72,69,Siap,Cukup Siap,67,Cukup Siap,67
+1595,14,82,52,66,Cukup Siap,Tidak Siap,61.47368421,Tidak Siap,57.80029326
+555,18,95,91,69,Siap,Siap,72.64705882,Siap,84.17788274
+3574,12,82,62,64,Tidak Siap,Tidak Siap,60.96551724,Tidak Siap,57.28288828
+3090,9,84,60,66,Cukup Siap,Tidak Siap,60,Tidak Siap,56.68878502
+4866,21,64,51,61,Tidak Siap,Tidak Siap,60,Tidak Siap,56.42853881
+4080,24,88,51,71,Siap,Cukup Siap,67,Cukup Siap,67
+1272,13,71,99,64,Tidak Siap,Cukup Siap,67,Cukup Siap,67
+6480,24,68,70,64,Tidak Siap,Cukup Siap,65.6,Tidak Siap,63.01668829
+4466,25,92,74,71,Siap,Cukup Siap,67,Cukup Siap,67
+6024,18,85,86,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6416,12,72,67,61,Tidak Siap,Tidak Siap,61.50537634,Tidak Siap,59.38096191
+6427,29,75,96,68,Cukup Siap,Siap,69,Siap,81.95466922
+6135,13,74,64,63,Tidak Siap,Tidak Siap,62.16363636,Tidak Siap,58.89379047
+4690,20,71,92,65,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+6376,22,78,61,68,Cukup Siap,Cukup Siap,67,Cukup Siap,67
+2763,16,77,74,65,Cukup Siap,Cukup Siap,66.36363636,Tidak Siap,63.81437247
+4110,27,92,81,70,Siap,Cukup Siap,68.33333333,Siap,76.08566906
+5544,18,85,57,67,Cukup Siap,Tidak Siap,64.9,Tidak Siap,61.81106647
+4709,20,78,85,69,Siap,Cukup Siap,67,Cukup Siap,67
+3664,27,90,92,72,Siap,Siap,73.46153846,Siap,84.29083545
+5231,23,72,61,66,Cukup Siap,Tidak Siap,63.0625,Tidak Siap,58.85556148
+1773,21,76,50,63,Tidak Siap,Cukup Siap,65.38461538,Tidak Siap,62.56379782
+5782,23,87,96,72,Siap,Siap,70,Siap,80.5117449

@@ -11,6 +11,8 @@ Library
 -NumPy
 -Matplotlib
 
+Sistem fuzzy Sugeno dan Mamdani diimplementasikan secara mandiri menggunakan bahasa pemrograman Python tanpa menggunakan library khusus seperti Scikit-Fuzzy. Seluruh tahapan, meliputi fuzzifikasi, pembentukan aturan fuzzy (fuzzy rules), inferensi, dan defuzzifikasi, dibuat menggunakan fungsi dan perhitungan matematis secara langsung. Library Pandas dan NumPy digunakan untuk pengolahan data dan operasi numerik, sedangkan Matplotlib digunakan untuk visualisasi hasil
+
 Dataset
 Dataset: StudentPerformanceFactors.csv
 variabel yang digunakan :

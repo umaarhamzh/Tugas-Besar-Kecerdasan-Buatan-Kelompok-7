@@ -35,6 +35,9 @@ Cara menjalakan programnya
 Reproduksibilitas
 Program menggunakan random_state = 42 untuk menjaga konsistensi pembagian dataset secara acak
 
-Pengembang
+Disusun Oleh :
+Delvin Dheo
+Najib Mohammad
+Umar Hamzah Aidutamam
 
 Kelompok 7 — Telkom University — 2026
